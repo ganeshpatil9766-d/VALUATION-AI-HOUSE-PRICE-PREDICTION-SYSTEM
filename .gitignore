@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+instance/*.db
+static/reports/*.pdf
+.venv/
+venv/
+*.egg-info/
+.DS_Store
